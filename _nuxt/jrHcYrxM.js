@@ -1,0 +1,1 @@
+import{r as e}from"./4z94HEE3.js";import{d as t,xt as n}from"./CFJL027W.js";function r(r){let i=e({dir:n(`ltr`)});return t(()=>r?.value||i.dir?.value||`ltr`)}export{r as t};
